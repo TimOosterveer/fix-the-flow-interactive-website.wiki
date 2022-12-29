@@ -1,0 +1,1 @@
+Tijdens het analyseren ben ik gaan kijken wat ik kon toevoegen aan mijn nieuwe/huidige design, 
