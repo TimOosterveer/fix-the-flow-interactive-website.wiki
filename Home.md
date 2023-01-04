@@ -8,6 +8,8 @@
 
 * :interrobang: [Testen](https://github.com/DikkeTimo/fix-the-flow-interactive-website/wiki/Testen)
 
+* [User test](https://github.com/DikkeTimo/fix-the-flow-interactive-website/wiki/User-testing)
+
 
 
 
